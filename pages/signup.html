@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up - AffordableVPN</title>
+    <link rel="stylesheet" href="../styles3.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <header class="header">
+        <nav class="container nav">
+            <div class="logo">
+                <h1>AffordableVPN</h1>
+            </div>
+        </nav>
+    </header>
+
+    <section class="signup-section">
+        <div class="container">
+            <div class="signup-container">
+                <div class="signup-header">
+                    <h1>Create Your Account</h1>
+                    <p>Start protecting your privacy in minutes</p>
+                </div>
+
+                <div class="signup-content">
+                    <div class="plan-summary">
+                        <h2>Selected Plan</h2>
+                        <div class="selected-plan-card">
+                            <h3>Annual Plan</h3>
+                            <div class="plan-price">
+                                <span class="amount">$4.99</span>
+                                <span class="period">/month</span>
+                            </div>
+                            <p class="billing-detail">Billed $59.88 annually</p>
+                            <ul class="plan-features">
+                                <li>✓ Unlimited Bandwidth</li>
+                                <li>✓ 6 Simultaneous Devices</li>
+                                <li>✓ Military-Grade Encryption</li>
+                                <li>✓ Global Server Access</li>
+                                <li>✓ 30-Day Money-Back Guarantee</li>
+                            </ul>
+                            <a href="pricing.html" class="change-plan">Change Plan</a>
+                        </div>
+
+                        <div class="trust-indicators">
+                            <div class="trust-badge">🔒 Secure Payment</div>
+                            <div class="trust-badge">✓ 30-Day Guarantee</div>
+                            <div class="trust-badge">⚡ Instant Access</div>
+                        </div>
+                    </div>
+
+                    <div class="signup-form-container">
+                        <form class="signup-form" action="#" method="POST">
+                            <h2>Account Information</h2>
+
+                            <div class="form-group">
+                                <label for="email">Email Address</label>
+                                <input type="email" id="email" name="email" required placeholder="you@example.com">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="password">Password</label>
+                                <input type="password" id="password" name="password" required
+                                    placeholder="Create a strong password">
+                                <small>At least 8 characters with letters and numbers</small>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="confirm-password">Confirm Password</label>
+                                <input type="password" id="confirm-password" name="confirm-password" required
+                                    placeholder="Re-enter your password">
+                            </div>
+
+                            <div class="divider">
+                                <span>or</span>
+                            </div>
+
+                            <button type="button" class="btn btn-google">
+                                <span class="google-icon">G</span>
+                                Sign up with Google
+                            </button>
+
+                            <h2 style="margin-top: 30px;">Payment Information</h2>
+
+                            <div class="form-group">
+                                <label for="card-number">Card Number</label>
+                                <input type="text" id="card-number" name="card-number" required
+                                    placeholder="1234 5678 9012 3456">
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="expiry">Expiry Date</label>
+                                    <input type="text" id="expiry" name="expiry" required placeholder="MM/YY">
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="cvv">CVV</label>
+                                    <input type="text" id="cvv" name="cvv" required placeholder="123">
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="billing-name">Cardholder Name</label>
+                                <input type="text" id="billing-name" name="billing-name" required
+                                    placeholder="John Doe">
+                            </div>
+
+                            <div class="form-group checkbox-group">
+                                <label>
+                                    <input type="checkbox" name="terms" required>
+                                    I agree to the <a href="about.html#privacy">Terms of Service</a> and <a
+                                        href="about.html#privacy">Privacy Policy</a>
+                                </label>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-large btn-block">
+                                Complete Purchase - $59.88
+                            </button>
+
+                            <p class="form-footer">
+                                By clicking "Complete Purchase", you agree to be charged $59.88 annually.
+                                You can cancel anytime and receive a full refund within 30 days.
+                            </p>
+                        </form>
+
+                        <div class="security-badges">
+                            <p>🔒 Secure checkout powered by industry-standard encryption</p>
+                            <div class="payment-methods">
+                                <span>💳 Visa</span>
+                                <span>💳 Mastercard</span>
+                                <span>💳 Amex</span>
+                                <span>💰 PayPal</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer footer-minimal">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2025 AffordableVPN. All rights reserved. | <a href="about.html#privacy">Privacy Policy</a> |
+                    <a href="contact.html">Support</a>
+                </p>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
